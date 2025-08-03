@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aladdin99 Bonus</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .bonus-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #FF4C4C;
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+            transition: background-color 0.3s;
+        }
+        .bonus-button:hover {
+            background-color: #E53935;
+        }
+        .slot-icon {
+            font-size: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slot-icon">🎰</div>
+    <h1>Aladdin99 Exclusive Welcome Bonus</h1>
+    <p>Get up to <strong>300% Bonus</strong> when you register today!</p>
+    <p>Play slots, live casino, 4D, sports betting, and more.</p>
+    <a href="https://tinyurl.com/57zzzt4h" class="bonus-button">Claim Your Bonus Now</a>
+</body>
+</html>
